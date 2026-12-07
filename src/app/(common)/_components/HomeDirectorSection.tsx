@@ -1,5 +1,5 @@
 import Image from "next/image";
-import directorImage from "../../../../public/director-two.jpeg"; // replace with your actual director image
+import directorImage from "../../../../public/directorTwo.jpeg"; // replace with your actual director image
 
 const directorMessage = {
   greeting: "সম্মানিত অভিভাবক ও শিক্ষার্থীবৃন্দ,\nসালাম ও শুভেচ্ছা রইল।",
